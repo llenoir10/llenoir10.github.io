@@ -64,5 +64,6 @@ The mental model that made it stick for me: the trunk is a highway with lanes
 router's on-ramp for one specific lane. One physical road, many lanes, one
 router directing traffic between them.
 
-*Next up: Building the router-on-a-stick config and verifying it works are two different things.
-On the next post, I'll dig into inter-VLAN routing verfication and troubleshooting. *
+*Next up: locking down the back door with SSH
+
+Right now anyone who can reach these devices can configure them — so the next post tightens that up with SSH, swapping insecure Telnet for an encrypted login on both the switch and the router.*
