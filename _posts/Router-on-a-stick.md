@@ -19,6 +19,9 @@ to serve every floor.
 Router-on-a-stick solves this by splitting that single physical connection into
 several *virtual* ones — one per department.
 
+## Topology
+<img src="llenoir10.hithub.io/photos/topology.png.">
+
 ## Naming the pieces
 
 - **VLAN** — a logical "floor." Keeps each department's traffic separate even
@@ -54,7 +57,10 @@ On the router, one subinterface per VLAN, each tagging with 802.1Q:
 ## Verification: Make sure it works
 
 show ip route on the router → both 192.168.10.0 and 192.168.20.0  are listed as connected
+
 show interfaces trunk on the switch → Fa0/4 trunking, VLANs 10 and 20 allowed
+
+ping from the PC device to server to ensure communucation between vlans
 
 
 ## Why it clicks
