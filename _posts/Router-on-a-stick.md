@@ -20,7 +20,7 @@ Router-on-a-stick solves this by splitting that single physical connection into
 several *virtual* ones — one per department.
 
 ## Topology
-<img src="llenoir10.hithub.io/photos/topology.png.">
+[Topology in Packet Tracer](llenoir10.hithub.io/photos/topology.png.)
 
 ## Naming the pieces
 
