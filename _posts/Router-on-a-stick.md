@@ -40,8 +40,7 @@ floor it came from.
 
 On the switch, the port facing the router becomes a trunk:
 
-    Switch(config)# interface fa0/1
-    Switch(config-if)# switchport mode trunk
+    
 
 On the router, one subinterface per VLAN, each tagging with 802.1Q:
 
@@ -56,11 +55,10 @@ On the router, one subinterface per VLAN, each tagging with 802.1Q:
 
 ## Verification: Make sure it works
 
-show ip route on the router → both 192.168.10.0 and 192.168.20.0  are listed as connected
-
-show interfaces trunk on the switch → Fa0/4 trunking, VLANs 10 and 20 allowed
-
-ping from the PC device to server to ensure communucation between vlans
+    Router# show ip route
+    Router# show ip interface brief
+    Switch# show interfaces trunk
+    PC> ping 192.168.20.10
 
 
 ## Why it clicks
@@ -70,6 +68,6 @@ The mental model that made it stick for me: the trunk is a highway with lanes
 router's on-ramp for one specific lane. One physical road, many lanes, one
 router directing traffic between them.
 
-*Next up: locking down the back door with SSH
+*Next up: locking down the back door with SSH.*
 
 Right now anyone who can reach these devices can configure them — so the next post tightens that up with SSH, swapping insecure Telnet for an encrypted login on both the switch and the router.*
