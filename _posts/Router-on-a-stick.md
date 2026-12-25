@@ -40,7 +40,7 @@ floor it came from.
 
 On the switch, the port facing the router becomes a trunk:
 
-    
+![Topology in Packet Tracer](/photos/Switch-commands.png)
 
 On the router, one subinterface per VLAN, each tagging with 802.1Q:
 
