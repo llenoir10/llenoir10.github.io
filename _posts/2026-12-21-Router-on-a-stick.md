@@ -23,7 +23,7 @@ several *virtual* ones — one per department.
 ![Topology in Packet Tracer](/photos/Topology-Screenshot.png)
 
 ## Address Table
-![Topology in Packet Tracer](/photos/Topology-Address-Table.png)
+![Topology in Packet Tracer](/photos/Address-Table.png)
 
 ## Naming the pieces
 
