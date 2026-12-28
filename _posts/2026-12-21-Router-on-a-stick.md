@@ -23,7 +23,12 @@ several *virtual* ones — one per department.
 ![Topology in Packet Tracer](/photos/Topology-Screenshot.png)
 
 ## Address Table
-![Topology in Packet Tracer](/photos/Address-Table.png)
+
+| Device | VLAN | IP Address | Subnet Mask | Gateway |
+|---|---:|---|---|---|
+| PC0 | 10 | 192.168.10.10 | 255.255.255.0 | 192.168.10.1 |
+| Laptop0 | 10 | 192.168.10.11 | 255.255.255.0 | 192.168.10.1 |
+| Server0 | 20 | 192.168.20.10 | 255.255.255.0 | 192.168.20.1 |
 
 ## Naming the pieces
 
@@ -73,4 +78,4 @@ router directing traffic between them.
 
 *Next up: locking down the back door with SSH.*
 
-Right now anyone who can reach these devices can configure them — so the next post tightens that up with SSH, swapping insecure Telnet for an encrypted login on both the switch and the router.*
+Right now anyone who can reach these devices can configure them — so the next post tightens that up with SSH, swapping insecure Telnet for an encrypted login on both the switch and the router.
