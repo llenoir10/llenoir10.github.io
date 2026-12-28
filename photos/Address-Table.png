@@ -1,0 +1,6 @@
+## Address Table
+
+| Device/Interface | VLAN | IP Address | Subnet Mask |
+|---|---:|---|---|
+| Router G0/0.10 | 10 | 192.168.10.1 | 255.255.255.0 |
+| Router G0/0.20 | 20 | 192.168.20.1 | 255.255.255.0 |
