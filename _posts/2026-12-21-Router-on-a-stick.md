@@ -22,6 +22,9 @@ several *virtual* ones — one per department.
 ## Topology
 ![Topology in Packet Tracer](/photos/Topology-Screenshot.png)
 
+## Address Table
+![Topology in Packet Tracer](/photos/Topology-Address-Table.png)
+
 ## Naming the pieces
 
 - **VLAN** — a logical "floor." Keeps each department's traffic separate even
